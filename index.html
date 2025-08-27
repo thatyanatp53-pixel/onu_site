@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relações Internacionais - América Central | ONU</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'un-blue': '#0072bc',
+                        'un-dark-blue': '#1b365d',
+                        'un-light-blue': '#009edb',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: #2d3748;
+            background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+            scroll-behavior: smooth;
+        }
+        
+        .hero-pattern {
+            background: linear-gradient(125deg, rgba(27, 54, 93, 0.92) 0%, rgba(0, 114, 188, 0.88) 100%), 
+                        url('https://placehold.co/1920x1080/1b365d/ffffff?text=Relações+Internacionais') center/cover;
+        }
+        
+        .country-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: linear-gradient(145deg, #ffffff 0%, #f8fafc 100%);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+            box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+        
+        .country-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+        }
+        
+        .stats-number {
+            font-size: 3rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #0072bc 0%, #009edb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .diplomacy-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #0072bc 0%, #009edb 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            box-shadow: 0 15px 35px rgba(0, 114, 188, 0.25);
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #0072bc 0%, #1b365d 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 5px;
+            background: linear-gradient(90deg, #0072bc, #009edb);
+            border-radius: 3px;
+        }
+        
+        .timeline-item {
+            position: relative;
+            padding-left: 3rem;
+            border-left: 4px solid #0072bc;
+            margin-left: 2rem;
+        }
+        
+        .timeline-dot {
+            position: absolute;
+            left: -0.85rem;
+            top: 0;
+            width: 1.6rem;
+            height: 1.6rem;
+            background: linear-gradient(135deg, #0072bc 0%, #009edb 100%);
+            border-radius: 50%;
+            border: 4px solid #f7fafc;
+            box-shadow: 0 0 0 3px #0072bc;
+        }
+        
+        .organization-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid #0072bc;
+        }
+        
+        .organization-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="antialiased">
+    <!-- Header -->
+    <header class="bg-white shadow-xl sticky top-0 z-40">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <div class="w-16 h-16 bg-gradient-to-r from-un-blue to-un-dark-blue rounded-full flex items-center justify-center mr-5">
+                        <span class="text-white text-3xl font-bold">UN</span>
+                    </div>
+                    <div>
+                        <h1 class="text-3xl font-bold gradient-text">NAÇÕES UNIDAS</h1>
+                        <p class="text-sm text-gray-600 font-medium">Relações Internacionais - América Central</p>
+                    </div>
+                </div>
+                
+                <nav class="hidden lg:flex space-x-8">
+                    <a href="#diplomacia" class="text-gray-700 hover:text-un-blue font-medium">Diplomacia</a>
+                    <a href="#organizacoes" class="text-gray-700 hover:text-un-blue font-medium">Organizações</a>
+                    <a href="#acordos" class="text-gray-700 hover:text-un-blue font-medium">Acordos</a>
+                    <a href="#cooperacao" class="text-gray-700 hover:text-un-blue font-medium">Cooperação</a>
+                    <a href="#desafios" class="text-gray-700 hover:text-un-blue font-medium">Desafios</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern text-white py-28 relative">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                    RELAÇÕES INTERNACIONAIS
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">
+                    Diplomacia, Cooperação e Integração Regional na América Central
+                </p>
+                <div class="flex justify-center space-x-4">
+                    <span class="bg-white/20 px-4 py-2 rounded-full text-sm">Diplomacia</span>
+                    <span class="bg-white/20 px-4 py-2 rounded-full text-sm">Comércio</span>
+                    <span class="bg-white/20 px-4 py-2 rounded-full text-sm">Cooperação</span>
+                    <span class="bg-white/20 px-4 py-2 rounded-full text-sm">Integração</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diplomacia Section -->
+    <section id="diplomacia" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 section-title gradient-text">DIPLOMACIA REGIONAL</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Estratégias diplomáticas e relações bilaterais que moldam o cenário internacional centro-americano
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-un-dark-blue">Relações Bilaterais</h3>
+                    <div class="space-y-6">
+                        <div class="p-6 bg-blue-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-un-blue">Com Estados Unidos</h4>
+                            <p class="text-gray-700">Parceria estratégica em segurança, comércio e migração através do CAFTA-DR</p>
+                        </div>
+                        <div class="p-6 bg-blue-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-un-blue">Com União Europeia</h4>
+                            <p class="text-gray-700">Acordo de Associação que inclui diálogo político, cooperação e comércio</p>
+                        </div>
+                        <div class="p-6 bg-blue-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-un-blue">Entre Países Centreamericanos</h4>
+                            <p class="text-gray-700">Relações de cooperação através do Sistema de Integração Centroamericana</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-2xl font-bold mb-6 text-un-dark-blue">Política Externa</h3>
+                    <div class="space-y-6">
+                        <div class="p-6 bg-green-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-green-700">Neutralidade Ativa</h4>
+                            <p class="text-gray-700">Alguns países mantêm política de neutralidade e não-alinhamento</p>
+                        </div>
+                        <div class="p-6 bg-green-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-green-700">Multilateralismo</h4>
+                            <p class="text-gray-700">Forte participação em organizações internacionais multilaterais</p>
+                        </div>
+                        <div class="p-6 bg-green-50 rounded-2xl">
+                            <h4 class="font-semibold mb-2 text-green-700">Cooperação Sul-Sul</h4>
+                            <p class="text-gray-700">Fortalecimento de relações com outros países em desenvolvimento</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Organizações Internacionais -->
+    <section id="organizacoes" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 section-title gradient-text">ORGANIZAÇÕES INTERNACIONAIS</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Participação ativa da América Central nos fóruns multilaterais globais
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="organization-card bg-white p-8 rounded-2xl shadow-lg">
+                    <div class="w-16 h-16 bg-un-blue rounded-2xl flex items-center justify-center text-white text-2xl mb-6">
+                        <i class="fas fa-globe-americas"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-4 text-un-dark-blue">ONU</h3>
+                    <p class="text-gray-700 mb-4">Todos os 7 países são membros plenos das Nações Unidas desde sua independência</p>
+                    <div class="text-sm text-un-blue font-semibold">
